@@ -83,8 +83,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “He who leaves the game wins it.”  
-> — Nicolas Chamfort
+> “Believe in yourself! Have faith in your abilities! Without a humble but reasonable confidence in your own powers you cannot be successful or happy.”  
+> — Norman Vincent Peale
 <!--ENDS_HERE_QUOTE_CARD-->
 
 ---
