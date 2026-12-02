@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “When you move beyond your fear, you feel free.”  
+> “Better late than never.”  
 > — Spencer Johnson
 <!--ENDS_HERE_QUOTE_CARD-->
 
