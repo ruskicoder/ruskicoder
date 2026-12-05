@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “It all depends on what you choose to believe.”  
+> “The quicker you let go of old cheese, the sooner you find new cheese.”  
 > — Spencer Johnson
 <!--ENDS_HERE_QUOTE_CARD-->
 
