@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “The quicker you let go of old cheese, the sooner you find new cheese.”  
+> “It is safer to search in the maze than to remain in a cheeseless situation.”  
 > — Spencer Johnson
 <!--ENDS_HERE_QUOTE_CARD-->
 
