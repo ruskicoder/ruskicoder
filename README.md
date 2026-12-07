@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “It is safer to search in the maze than to remain in a cheeseless situation.”  
+> “What you are afraid of is never as bad as what you imagine. The fear you let build up in your mind is worse than the situation that actually exists.”  
 > — Spencer Johnson
 <!--ENDS_HERE_QUOTE_CARD-->
 
