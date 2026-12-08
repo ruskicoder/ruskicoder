@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “What you are afraid of is never as bad as what you imagine. The fear you let build up in your mind is worse than the situation that actually exists.”  
+> “When you change what you believe, you change what you do.”  
 > — Spencer Johnson
 <!--ENDS_HERE_QUOTE_CARD-->
 
