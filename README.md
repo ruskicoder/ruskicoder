@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “When you change what you believe, you change what you do.”  
+> “What would you do if you weren't afraid?”  
 > — Spencer Johnson
 <!--ENDS_HERE_QUOTE_CARD-->
 
