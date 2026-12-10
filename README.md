@@ -83,8 +83,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “What would you do if you weren't afraid?”  
-> — Spencer Johnson
+> “However difficult life may seem, there is always something you can do and succeed at.”  
+> — Stephen Hawking
 <!--ENDS_HERE_QUOTE_CARD-->
 
 ---
