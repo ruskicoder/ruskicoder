@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “However difficult life may seem, there is always something you can do and succeed at.”  
+> “Where there's life, there's hope.”  
 > — Stephen Hawking
 <!--ENDS_HERE_QUOTE_CARD-->
 
