@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Where there's life, there's hope.”  
+> “I'm not afraid of death, but I'm in no hurry to die.”  
 > — Stephen Hawking
 <!--ENDS_HERE_QUOTE_CARD-->
 
