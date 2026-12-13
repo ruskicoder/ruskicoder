@@ -71,8 +71,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [system-prompts](https://github.com/ruskicoder/system-prompts) | Centralized system prompts for AI agents | Python |
+| [chss](https://github.com/ruskicoder/chss) | Free offline chess practice: Maia-3 and Stockfish in the browser | TypeScript |
 | [fap-aio](https://github.com/ruskicoder/fap-aio) | An All in one FAP extension suite | TypeScript |
-| [studocu-tool](https://github.com/ruskicoder/studocu-tool) | A Studocu helper tool to download files. | JavaScript |
 <!--END_FEATURED_PROJECTS-->
 
 <!-- The above block is auto-managed. See .github/workflows/update-featured.yml -->
