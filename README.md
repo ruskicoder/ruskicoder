@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Quiet people have the loudest minds.”  
+> “The universe doesn't allow perfection.”  
 > — Stephen Hawking
 <!--ENDS_HERE_QUOTE_CARD-->
 
