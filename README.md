@@ -83,8 +83,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “The universe doesn't allow perfection.”  
-> — Stephen Hawking
+> “Monsters are real, and ghosts are real too. They live inside us, and sometimes, they win.”  
+> — Stephen King
 <!--ENDS_HERE_QUOTE_CARD-->
 
 ---
