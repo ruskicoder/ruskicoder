@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Monsters are real, and ghosts are real too. They live inside us, and sometimes, they win.”  
+> “Amateurs sit and wait for inspiration, the rest of us just get up and got to work.”  
 > — Stephen King
 <!--ENDS_HERE_QUOTE_CARD-->
 
