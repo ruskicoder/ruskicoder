@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Amateurs sit and wait for inspiration, the rest of us just get up and got to work.”  
+> “The scariest moment is always just before you start. After that, things can only get better.”  
 > — Stephen King
 <!--ENDS_HERE_QUOTE_CARD-->
 
