@@ -83,8 +83,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Either get busy living or get busy dying.”  
-> — Stephen King
+> “The road to success is always under construction.”  
+> — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
 ---
