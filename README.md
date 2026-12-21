@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “The road to success is always under construction.”  
+> “You can't tell big dreams to small minded people.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
