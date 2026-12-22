@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “You can't tell big dreams to small minded people.”  
+> “Show up even when you don't want to show up.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
