@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Show up even when you don't want to show up.”  
+> “Everybody by your side ain't on your side.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
