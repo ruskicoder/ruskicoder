@@ -71,8 +71,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [system-prompts](https://github.com/ruskicoder/system-prompts) | Centralized system prompts for AI agents | Python |
+| [homelab-diagram](https://github.com/ruskicoder/homelab-diagram) | Home network diagrams in the browser (static site) | C# |
 | [chss](https://github.com/ruskicoder/chss) | Free offline chess practice: Maia-3 and Stockfish in the browser | TypeScript |
-| [fap-aio](https://github.com/ruskicoder/fap-aio) | An All in one FAP extension suite | TypeScript |
 <!--END_FEATURED_PROJECTS-->
 
 <!-- The above block is auto-managed. See .github/workflows/update-featured.yml -->
