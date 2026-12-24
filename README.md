@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Everybody by your side ain't on your side.”  
+> “Stop wasting time looking at someone else's reality while doing nothing about yours.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
