@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Stop wasting time looking at someone else's reality while doing nothing about yours.”  
+> “Don't hate the player. Change the game.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
