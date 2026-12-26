@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Don't hate the player. Change the game.”  
+> “The dream is free, but the hustle is sold separately.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
