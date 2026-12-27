@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “The dream is free, but the hustle is sold separately.”  
+> “If you want to be successful, you have to jump, there's no way around it.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
