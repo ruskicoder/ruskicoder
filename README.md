@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “If you want to be successful, you have to jump, there's no way around it.”  
+> “Failure means you've now learned another valuable lesson that pushes you one step closer to success.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
