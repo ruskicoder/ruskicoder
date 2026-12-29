@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Failure means you've now learned another valuable lesson that pushes you one step closer to success.”  
+> “Do not ignore the passion that burns in you. Spend time to discover your gift.”  
 > — Steve Harvey
 <!--ENDS_HERE_QUOTE_CARD-->
 
