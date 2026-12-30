@@ -83,8 +83,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Do not ignore the passion that burns in you. Spend time to discover your gift.”  
-> — Steve Harvey
+> “Incredible change happens in your life when you decide to take control of what you do have power over instead of craving control over what you don't.”  
+> — Steve Maraboli
 <!--ENDS_HERE_QUOTE_CARD-->
 
 ---
