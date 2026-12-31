@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “Incredible change happens in your life when you decide to take control of what you do have power over instead of craving control over what you don't.”  
+> “You must learn to let go. Release the stress. You were never in control anyway.”  
 > — Steve Maraboli
 <!--ENDS_HERE_QUOTE_CARD-->
 
