@@ -83,8 +83,8 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “You must learn to let go. Release the stress. You were never in control anyway.”  
-> — Steve Maraboli
+> “The man who removes a mountain begins by carrying away small stones.”  
+> — William Faulkner
 <!--ENDS_HERE_QUOTE_CARD-->
 
 ---
