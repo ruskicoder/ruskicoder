@@ -83,7 +83,7 @@ Passionate about building reliable software, exploring open-source, and sharing 
 ## 💬 Random Dev Quote
 
 <!--STARTS_HERE_QUOTE_CARD-->
-> “The man who removes a mountain begins by carrying away small stones.”  
+> “Always dream and shoot higher than you know you can do. Do not bother just to be better than your contemporaries or predecessors. Try to be better than yourself.”  
 > — William Faulkner
 <!--ENDS_HERE_QUOTE_CARD-->
 
